@@ -1,0 +1,25 @@
+{
+    "mcpServers": {
+        "greeter": {
+            "url": "http://localhost:3000/mcp",
+            "type": "http",
+
+            "env": {
+                "ALLOWED_HOSTS": "localhost,apps-burke.patrone.dev",
+                "ALLOWED_ORIGINS": "http://localhost:3000,https://apps-burke.patrone.dev",
+                "MCP_DEBUG": "1"
+            }
+        },
+        "apps-burke": {
+            "url": "https://apps-burke.patrone.dev/mcp",
+            "type": "http",
+            "command": "node",
+            "args": ["dist/index.js"],
+            "env": {
+                "ALLOWED_HOSTS": "localhost,apps-burke.patrone.dev",
+                "ALLOWED_ORIGINS": "http://localhost:3000,https://apps-burke.patrone.dev",
+                "MCP_DEBUG": "1"
+            }
+        }
+    }
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>MCP App</title>
+        <link href="/pico.classless.slate.css" rel="stylesheet" />
+    </head>
+    <body>
+        <main class="container">
+            <article class="card">
+                <header>
+                    <h1>Welcome to the MCP App</h1>
+                </header>
+                <div id="greeting" aria-live="polite"></div>
+                <form id="form">
+                    <label for="name-input">
+                        Enter your name:
+                        <input
+                            type="text"
+                            id="name-input"
+                            placeholder="Your name here..."
+                        />
+                    </label>
+                    <button type="submit">Say Hello</button>
+                </form>
+            </article>
+        </main>
+        <script type="module" src="/src/mcp-app.ts"></script>
+    </body>
+</html>
